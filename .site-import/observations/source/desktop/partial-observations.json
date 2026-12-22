@@ -40,5 +40,13 @@
     "status": "passed",
     "screenshot": "menu-resources.png",
     "dom": "menu-resources.json"
+  },
+  {
+    "control": "Search",
+    "trigger": "click then enter repository name",
+    "observed": "search dialog opens and accepts repository query",
+    "status": "passed",
+    "screenshot": "popup-search.png",
+    "dom": "popup-search.json"
   }
 ]
