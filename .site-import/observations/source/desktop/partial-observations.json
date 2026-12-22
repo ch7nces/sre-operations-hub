@@ -1,0 +1,44 @@
+[
+  {
+    "control": "initial desktop page",
+    "result": "repository heading and global navigation visible",
+    "status": "passed",
+    "screenshot": "01-top.png"
+  },
+  {
+    "control": "Products",
+    "trigger": "click",
+    "expected": "Repository hosting, code review, and collaboration",
+    "observed": "Repository hosting, code review, and collaboration",
+    "status": "passed",
+    "screenshot": "menu-products.png",
+    "dom": "menu-products.json"
+  },
+  {
+    "control": "Developers",
+    "trigger": "click",
+    "expected": "Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
+    "observed": "Your source for the latest features, improvements, and fixes across GitHub products, all in one place.",
+    "status": "passed",
+    "screenshot": "menu-developers.png",
+    "dom": "menu-developers.json"
+  },
+  {
+    "control": "Businesses",
+    "trigger": "click",
+    "expected": "Enterprise-grade code security",
+    "observed": "Enterprise-grade code security",
+    "status": "passed",
+    "screenshot": "menu-businesses.png",
+    "dom": "menu-businesses.json"
+  },
+  {
+    "control": "Resources",
+    "trigger": "click",
+    "expected": "Events & webinars",
+    "observed": "Events & webinars",
+    "status": "passed",
+    "screenshot": "menu-resources.png",
+    "dom": "menu-resources.json"
+  }
+]
